@@ -1,0 +1,31 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "Full-stack Todo Application with React, Express, and flexible database support",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build && cd ../backend && npm run build",
+    "start": "cd backend && npm start",
+    "start:prod": "cd backend && npm run start:prod",
+    "lint": "cd frontend && npm run lint && cd ../backend && npm run lint",
+    "test": "cd backend && npm test",
+    "clean": "rm -rf backend/dist backend/node_modules frontend/dist frontend/node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "todo",
+    "task-management",
+    "react",
+    "express",
+    "typescript",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "MIT"
+}
